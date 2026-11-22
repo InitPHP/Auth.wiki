@@ -38,7 +38,7 @@ interface AdapterInterface
 
 Return the value stored under `$key`, or `$default` when the key is
 absent. A stored `null` counts as present and is returned verbatim —
-use [`has()`](#has) when you need to distinguish "absent" from
+use [`has()`](#hasstring-key-bool) when you need to distinguish "absent" from
 "present-but-null".
 
 ### `set(string $key, mixed $value): static`

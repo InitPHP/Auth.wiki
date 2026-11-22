@@ -114,7 +114,7 @@ Controls cross-site cookie behaviour. Defaults to `'Lax'`.
 | --- | --- | --- |
 | `'Strict'` | Same-site requests only | Hardest setting; breaks third-party links into authenticated pages. |
 | `'Lax'` | Same-site requests + top-level navigations | The default; appropriate for most web apps. |
-| `'None'` | Always | Required for cross-site embedding (iframes, third-party widgets). **Forces `secure=true`.** |
+| `'None'` | Always | Required for cross-site embedding (iframes, third-party widgets). **Requires `secure=true`.** |
 
 The constructor rejects `SameSite=None + Secure=false` eagerly:
 

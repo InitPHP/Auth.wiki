@@ -4,9 +4,9 @@
 
 | | |
 | --- | --- |
-| PHP | `^8.0` (tested through 8.4) |
+| PHP | `^8.2` (tested through 8.5) |
 | Extensions | `ext-json`, `ext-hash` (bundled with default PHP builds) |
-| Runtime dependencies | [`initphp/parameterbag`](https://github.com/InitPHP/ParameterBag) `^2.0` |
+| Runtime dependencies | [`initphp/parameterbag`](https://github.com/InitPHP/ParameterBag) `^3.0` |
 
 Development dependencies (PHPUnit, PHPStan, PHP-CS-Fixer) live under
 `require-dev` and are not installed when you depend on
@@ -58,11 +58,10 @@ requires `vendor/autoload.php` before instantiating the type.
 
 Every PR runs the test matrix against:
 
-- PHP 8.0
-- PHP 8.1
 - PHP 8.2
 - PHP 8.3
 - PHP 8.4
+- PHP 8.5
 
 The static analysis (PHPStan level 8) and code-style (PHP-CS-Fixer) jobs
 run against the highest supported version.
